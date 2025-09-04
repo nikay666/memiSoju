@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>Make_SojuMash</defName>
+    <label>Сделать сусло для соджу</label>
+    <jobString>Готовит сусло для соджу.</jobString>
+    <workAmount>800</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Brewing</soundWorking>
+    <workSkill>Cooking</workSkill>
+    <skillRequirements>
+      <Cooking>4</Cooking>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RawPotatoes</li>
+            <li>RawRice</li>
+            <li>VCE_Flour</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>RawPotatoes</li>
+        <li>RawRice</li>
+        <li>VCE_Flour</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Soju_Must>20</Soju_Must>
+    </products>
+    <recipeUsers>
+      <li>Brewery</li>
+    </recipeUsers>
+    <researchPrerequisite>Brewing</researchPrerequisite>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<PipeSystem.ProcessDef>
+		<defName>SojuMashToSoju</defName>
+		<label>Ферментирует сусло для соджи в соджу</label>
+		<description>Превращает 25 сусла для соджу в 25 соджу.</description>
+		<spawnOnInteractionCell>true</spawnOnInteractionCell>
+		<autoExtract>true</autoExtract>
+		<priorityInBillList>1</priorityInBillList>
+		<ingredients>
+			<li>
+				<thing>Soju_Must</thing>
+				<countNeeded>25</countNeeded>
+			</li>
+		</ingredients>
+		<ticks>100000</ticks>
+		<results>
+			<li>
+				<thing>Drink_Soju</thing>
+				<count>25</count>
+			</li>
+		</results>
+		<temperatureRuinable>true</temperatureRuinable>
+		<minSafeTemperature>3</minSafeTemperature>
+		<maxSafeTemperature>27</maxSafeTemperature>
+		<rareTicksToDestroy>10</rareTicksToDestroy>
+		<destroyIngredientsOnStart>true</destroyIngredientsOnStart>
+	</PipeSystem.ProcessDef>
+</Defs>
